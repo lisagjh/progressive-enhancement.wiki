@@ -1,13 +1,13 @@
 ## UI componenten
 Maak minimaal 3 van onderstaande user interface componenten:
 
-- [ ] Veelgestelde vragen
+- [x] Veelgestelde vragen
 - [ ] Switch control
 - [ ] Mobiel menu
 - [ ] Rating
 - [ ] Favorieten picker
 - [ ] Carousel
-- [ ] File upload met preview
+- [x] File upload met preview
 - [ ] Tabbladen
 
 
