@@ -4,3 +4,9 @@ Voor sprint 11 is het het interessantst om componenten uit je ontwerp voor de le
 
 Ieder teamlid werkt minimaal 2 componenten uit.
 
+
+### Bronnen
+
+1. [micro interaction examples](https://userpilot.com/blog/micro-interaction-examples/)
+2. [Micro-Interactions: a designer’s superpower](https://uxdesign.cc/micro-interactions-a-superpower-of-successful-design-ef7706154934)
+
