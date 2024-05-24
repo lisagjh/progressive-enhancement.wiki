@@ -36,7 +36,8 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 
 ```css
 @media (prefers-reduced-motion: no-preference) {
-
+/* code met animaties , zodat de animaties niet te zien zijn wanneer de gebruiker reduced motion aan heeft staan op diens device */
+}
 ```
 
 #### 8. Test enhancedere versie again
