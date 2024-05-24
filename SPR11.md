@@ -34,6 +34,10 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 
 #### 7. Laag 3: meer CSS! JS! @supports!
 
+```css
+@media (prefers-reduced-motion: no-preference) {
+
+```
 
 #### 8. Test enhancedere versie again
 
