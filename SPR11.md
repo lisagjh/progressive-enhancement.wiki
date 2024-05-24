@@ -10,3 +10,31 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 1. [micro interaction examples](https://userpilot.com/blog/micro-interaction-examples/)
 2. [Micro-Interactions: a designer’s superpower](https://uxdesign.cc/micro-interactions-a-superpower-of-successful-design-ef7706154934)
 
+
+## Nav
+
+#### 1. Component beschrijving
+
+#### 2. Schets
+
+
+
+#### 3. Laag 1: core functionality in HTML
+
+
+#### 4. Test HTML in browsers
+
+--> browserstack
+
+#### 5. Laag 2: CSS
+
+
+
+#### 6. Test deze enhanced versie op verschillende browsers en devices
+
+#### 7. Laag 3: meer CSS! JS! @supports!
+
+
+#### 8. Test enhancedere versie again
+
+#### 9. Documenteren maar!
