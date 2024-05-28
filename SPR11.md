@@ -15,22 +15,105 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 
 #### 1. Component beschrijving
 
+een ```<nav>``` element met een ```<ul>``` en ```<li>``` elementen, met daarin een ```<a>``` .
+
 #### 2. Schets
 
-
+ERROR: schets is not available.
 
 #### 3. Laag 1: core functionality in HTML
 
+```html
+<nav class="menu">
+            <ul class="menu-list">
+                <li class="home">
+                    <a href="/index.html">
+                        <img src="/assets/svg/house.svg" alt="img">
+                        Home
+                    </a>
+                </li>
+                <li class="lessons">
+                    <a href="#">
+                        <img src="/assets/svg/lessons.svg" alt="img">
+                        Lessons
+                    </a>
+                </li>
+                <li class="playlists">
+                    <a href="#">
+                        <img src="/assets/svg/playlists.svg" alt="img">
+                        Playlists
+                    </a>
+                </li>
+                <li class="stories">
+                    <a href="#">
+                        <img src="/assets/svg/headphone.svg" alt="img">
+                        Stories
+                    </a>
+                </li>
+                <li class="profile">
+                    <a href="#">
+                        <img src="/assets/svg/profile.svg" alt="img">
+                        Profile
+                    </a>
+                </li>
+            </ul>
+        </nav>
+```
 
 #### 4. Test HTML in browsers
 
---> browserstack
+werkt goed. mooi man.
 
 #### 5. Laag 2: CSS
 
+```css
+nav {
+  display: none;
+  position: fixed;
+  top: 0px;
+  transition: all 0.3s ease-in-out;
+}
 
+nav ul {
+  display: flex;
+  flex-direction: row;
+  width: 100vw;
+}
+
+nav li {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 105px;
+  list-style: none;
+  padding-top: var(--space-small);
+  transition: all 0.3s ease-in;
+}
+
+nav a {
+  color: var(--black);
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+nav a:visited {
+  color: var(--black);
+}
+
+nav img {
+  width: 45px;
+  height: 45px;
+  margin-bottom: var(--half);
+}
+```
 
 #### 6. Test deze enhanced versie op verschillende browsers en devices
+
+wauwie
 
 #### 7. Laag 3: meer CSS! JS! @supports!
 
@@ -42,8 +125,11 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 
 #### 8. Test enhancedere versie again
 
+zo pleasurable
+
 #### 9. Documenteren maar!
 
+yeah
 
 ***
 
