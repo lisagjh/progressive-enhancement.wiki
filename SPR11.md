@@ -11,11 +11,13 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 2. [Micro-Interactions: a designer’s superpower](https://uxdesign.cc/micro-interactions-a-superpower-of-successful-design-ef7706154934)
 
 
-## Nav
+## menu
 
 #### 1. Component beschrijving
 
-een ```<nav>``` element met een ```<ul>``` en ```<li>``` elementen, met daarin een ```<a>``` .
+een menu word gebruikt om door de website heen te navigeren.
+
+dit menu ```<nav>``` element met een ```<ul>``` en ```<li>``` elementen, met daarin een ```<a>``` .
 
 #### 2. Schets
 
@@ -190,20 +192,60 @@ yeah
 
 #### 1. Component beschrijving
 
+een formulier word gebruikt om gegevens op te slaan en/of te verzenden.
+
 #### 2. Schets
 
-
+ERROR: schets is not available.
 
 #### 3. Laag 1: core functionality in HTML
 
+```html
+<h1>Maak een nieuw account aan:</h1>
+        <form action="/form-succes.html">
+            <fieldset>
+                <legend>Gebruikers gegevens</legend>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" required>
+
+                <label for="name">Naam</label>
+                <input type="text" id="name" required>
+            </fieldset>
+
+            <fieldset id="passwords">
+                <legend>Stel wachtwoord in</legend>
+                <label for="password">Wachtwoord</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="repeat-password">Herhaal wachtwoord</label>
+                <input type="password" id="repeat-password" name="repeat-password" required>
+            </fieldset>
+
+            <button type="submit">Maak account</button>
+        </form>
+```
 
 #### 4. Test HTML in browsers
 
---> browserstack
+werkt goed B)
 
 #### 5. Laag 2: CSS
 
+
 ```css
+
+/** legend in de fieldset styling **/
+
+fieldset {
+  position: relative;
+  padding-block-start: calc(var(--reg) + 1.5lh);
+}
+
+legend {
+  position: absolute;
+  top
+
 form:invalid button {
   background-color: var(--grey);
   cursor: not-allowed;
