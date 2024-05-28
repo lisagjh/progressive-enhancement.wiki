@@ -65,7 +65,12 @@ Ieder teamlid werkt minimaal 2 componenten uit.
 
 #### 5. Laag 2: CSS
 
-
+```css
+form:invalid button {
+  background-color: var(--grey);
+  cursor: not-allowed;
+}
+```
 
 #### 6. Test deze enhanced versie op verschillende browsers en devices
 
