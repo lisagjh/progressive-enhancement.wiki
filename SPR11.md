@@ -68,7 +68,6 @@ werkt goed. mooi man.
 
 ```css
 nav {
-  display: none;
   position: fixed;
   top: 0px;
   transition: all 0.3s ease-in-out;
@@ -118,9 +117,62 @@ wauwie
 #### 7. Laag 3: meer CSS! JS! @supports!
 
 ```css
-@media (prefers-reduced-motion: no-preference) {
-/* code met animaties , zodat de animaties niet te zien zijn wanneer de gebruiker reduced motion aan heeft staan op diens device */
+nav {
+  display: none;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+.hamburger rect {
+  transition: all 0.25s ease-in-out;
+}
+
+svg .rect-one {
+  transform-origin: right;
+}
+
+svg .rect-three {
+  transform-origin: left;
+}
+
+.cross .rect-one {
+  transform: rotate(-45deg);
+  translate: 5px -20px;
+}
+
+.cross .rect-three {
+  transform: rotate(45deg);
+  translate: 35px -55px;
+}
+
+.cross .rect-two {
+  opacity: 0;
+  translate: -200px;
+}
+.move-btn {
+  translate: 0 110px;
+}}
+```
+
+```js
+const menuBtn = document.querySelector(".menu-btn");
+const nav = document.querySelector("nav");
+const menuSpan = document.querySelector(".menu-span")
+const sluitSpan = document.querySelector(".sluit-span")
+
+menuBtn.addEventListener("click", function () {
+  nav.classList.toggle("show");
+  menuBtn.classList.toggle("move-btn");
+  menuBtn.classList.toggle("cross");
+});
+
+// close menu when clicked outside of it
+document.onclick = function (e) {
+  if (!menuBtn.contains(e.target) && !nav.contains(e.target)) {
+    nav.classList.remove("show");
+    menuBtn.classList.remove("move-btn");
+    menuBtn.classList.remove("cross");
+  }
+};
 ```
 
 #### 8. Test enhancedere versie again
